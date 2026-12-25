@@ -1,0 +1,7 @@
+Clean-copy test 2026-12-24: copied publish-976 to /tmp/clean-976,
+gcc -O2 -o census976 census976.c -lm,
+./census976 1000000 -> reproduces July 2026 endpoints/min-ratios
+(F(10^6)=999920001601, minratio [100000,1000000]=11878820101/11901282649),
+gunzip records.csv.gz; python3 verify976.py records.csv 20000 99999966
+9999993200001157 -> records prefix match (1560), witness prime factor
+check PASS, negative controls detected, OVERALL PASS.
